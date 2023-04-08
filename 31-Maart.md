@@ -16,3 +16,5 @@ Cyd heeft ons verteld (en laten zien) wat de common mistakes zijn in creative we
 ** [Voorbeeld 1: Atria 🌷](https://atria.non-linear.studio/)
 <br>
 *** [Voorbeeld 2: Halo Media 🌷](https://halomedia.com/)
+
+
