@@ -15,6 +15,6 @@ Cyd heeft ons verteld (en laten zien) wat de common mistakes zijn in creative we
 * Not adding a text alternative to letter animations
 * Not respecting prefers-reduced-motion
 
-** [🌷 Voorbeeld 1: Atria](https://atria.non-linear.studio/)
+** [Voorbeeld 1: Atria 🌷](https://atria.non-linear.studio/)
 <br>
-*** [🌷 Voorbeeld 2: Halo Media](https://halomedia.com/)
+*** [Voorbeeld 2: Halo Media 🌷](https://halomedia.com/)
