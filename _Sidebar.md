@@ -5,7 +5,7 @@ Leuk als bewijslast voor het assessment!
 
 ***
 
-[31 Maar 2023 - Accessibility in Creative Development](https://github.com/moonlightlizaa/we-love-web/wiki/31-Maart#accessibility-in-creative-development-)
+[ 🌷 31 Maart 2023 - Accessibility in Creative Development](https://github.com/moonlightlizaa/we-love-web/wiki/31-Maart#accessibility-in-creative-development-)
 
 ***
 Veel plezier!💗🫧🌷
