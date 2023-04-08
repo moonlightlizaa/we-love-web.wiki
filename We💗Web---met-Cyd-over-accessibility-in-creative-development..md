@@ -1,1 +1,1 @@
-# Accessibility in creative development.
+# Accessibility in creative development
