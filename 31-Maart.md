@@ -4,8 +4,6 @@ Op 31 maart hadden we een we love web sessie met Cyd over Accessibility in creat
 
 ![weloveweb](https://user-images.githubusercontent.com/106411511/230719707-139e46ab-7441-4f23-be64-4c607f609e60.jpg)
 
-
-
 Cyd heeft ons verteld (en laten zien) wat de common mistakes zijn in creative websites met ook een paar voorbeelden erbij:
 
 * Removing ability to select text **
