@@ -1,4 +1,4 @@
-# Accessibility in Creative Development
+# Accessibility in Creative Development 🌷
 
 Op 31 maart hadden we een we love web sessie met Cyd over Accessibility in creative development. 
 
